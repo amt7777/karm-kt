@@ -10,11 +10,11 @@ def generuj_haslo(dlugosc):
     # 3. powtórz dlugosc razy: wylosuj znak ze znaki i doklej do hasła
     for _ in range(dlugosc):
         haslo = haslo + secrets.choice(znaki)
-    # 5. zwróć hasło
-    return  haslo
+    # 4. zwróć hasło
+    return haslo
 
 
-# 6. zapytaj o długość (pamiętaj o int) i wywołaj funkcję i wypisz wynik
+# 5. zapytaj o długość (pamiętaj o int) i wywołaj funkcję i wypisz wynik
 dlugosc = int(input("Długość? "))
 if dlugosc < 8:
     print("Za krótkie! Minimum 8 znaków.")
